@@ -68,8 +68,9 @@ hierarchical layouts, shipped as a library, a CLI and a composite GitHub Action.
 - **Composed reports** — tables, KPIs, charts, crosstabs, TOC, images and watermarks
 - **Tamper-evident signing** — HMAC or Ed25519 seals with key rotation (`isis-report sign` / `verify`)
 - **Built to ship** — ASVS-mapped security, pip-audit/Semgrep/CodeQL gates, SBOM and Sigstore attestations on every release
+- **Python and Rust** — the same payload contract in both; the Rust port is validated with golden parity fixtures ([docs.rs](https://docs.rs/isis-report-lib))
 
-`pip install isis-report-lib` · `Python 3.11+` · `MIT`
+`pip install isis-report-lib` · `cargo install isis-report-lib --features cli` · `Python 3.11+` · `MIT`
 
 [Docs](https://thepaneb.github.io/isis-report-lib/) ·
 [Gallery](https://thepaneb.github.io/isis-report-lib/gallery/) ·
@@ -105,7 +106,7 @@ Release notes and the full history live in the [changelog](https://github.com/th
 ## Toolbox
 
 `TypeScript` · `Python` · `Rust` · `Tauri 2` · `PL/SQL` · `Oracle Database` ·
-`node-oracledb` · `Robyn` · `Flask` · `Flet` · `Kotlin` · `Android` · `SQLite` · `Docker` · `GitHub Actions` · `VS Code API`
+`node-oracledb` · `Robyn` · `Flask` · `Flet` · `Kotlin` · `Android` · `SQLite` · `Docker` · `GitHub Actions` · `VS Code API` · `Cargo`
 
 ## What I care about
 
