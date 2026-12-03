@@ -16,10 +16,11 @@
 I build developer tools for teams that run **Oracle in production** — and a few
 practical Python and Rust projects.
 
-Most of my work sits between the database and the editor: making PL/SQL
-testable, observable and debuggable without leaving VS Code.
+Most of my work sits close to the data: making PL/SQL testable, observable and
+debuggable without leaving VS Code, and turning tabular data into documents
+without running a server.
 
-## Currently building
+## Featured projects
 
 ### [utPLSQL Test Runner](https://marketplace.visualstudio.com/items?itemName=paneb.vscode-utplsql) for VS Code
 
@@ -70,7 +71,7 @@ hierarchical layouts, shipped as a library, a CLI and a composite GitHub Action.
 - **Built to ship** — ASVS-mapped security, pip-audit/Semgrep/CodeQL gates, SBOM and Sigstore attestations on every release
 - **Python and Rust** — the same payload contract in both; the Rust port is validated with golden parity fixtures
 
-`pip install isis-report-lib` · `cargo install isis-report-lib --features cli` · `Python 3.11+` · `MIT`
+`pip install isis-report-lib` · `cargo install isis-report-lib --features cli` · `Python 3.11+` · `Rust 1.89+` · `MIT`
 
 [Docs (en · pt-BR)](https://thepaneb.github.io/isis-report-lib/) ·
 [Gallery](https://thepaneb.github.io/isis-report-lib/gallery/) ·
@@ -82,12 +83,12 @@ hierarchical layouts, shipped as a library, a CLI and a composite GitHub Action.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[isis_report](https://thepaneb.github.io/isis-report/)** | Async microservice that renders PDF reports from customizable hierarchical layouts | Python · Robyn |
+| **[isis_report](https://thepaneb.github.io/isis-report/)** | Async microservice that turns JSON or `.toon` payloads into print-ready PDFs, with MCP tools and OpenAPI docs | Python · Robyn |
 | **[Samsung Remote](https://thepaneb.github.io/samsung-remote/)** | Desktop and Android app to control Samsung (Tizen) TVs over the local network, with SmartThings as a fallback | Rust · Tauri 2 · TypeScript |
 | **[My Tuya Home](https://thepaneb.github.io/my-tuya-home/)** | Self-hosted dashboard for Tuya/SmartLife smart plugs with live energy, cascade totals and a native Flet app | Python · Flask · Flet |
 | **[paneb-videogen](https://thepaneb.github.io/paneb-videogen/)** | Android app + API to generate short videos from prompts and images, with swappable providers (free mock, Kling cloud, local ComfyUI + LTX) | TypeScript · Kotlin · SQLite |
-| **[base_flask](https://thepaneb.github.io/base-flask/)** | Flask workspace template with VS Code Dev Containers | Python · Docker |
-| **[base_robyn](https://thepaneb.github.io/base-robyn/)** | Robyn workspace template with VS Code Dev Containers | Python · Docker |
+| **[base_flask](https://thepaneb.github.io/base-flask/)** | Flask workspace template — Python 3.15, blueprints and uv in a Dev Container, no local setup | Python · Docker |
+| **[base_robyn](https://thepaneb.github.io/base-robyn/)** | Robyn workspace template — Python 3.14, modular discovery, OpenAPI/ReDoc and Docker Compose | Python · Docker |
 | **[utPLSQL](https://github.com/thepaneb/utPLSQL)** | Personal fork of the utPLSQL testing framework | PL/SQL |
 
 The full project hub, with a landing page for each public project, is at
@@ -95,14 +96,14 @@ The full project hub, with a landing page for each public project, is at
 
 ## Writing
 
-Notes on building Oracle and PL/SQL tooling, published on LinkedIn:
+Notes on building developer tooling, published on LinkedIn:
 
 - [A native Test Explorer for utPLSQL](https://www.linkedin.com/feed/update/urn:li:share:7522375845034999808/)
 - [Run tests from CodeLens, without leaving the editor](https://www.linkedin.com/feed/update/urn:li:share:7523750972209348608/)
 - [PL/SQL coverage inside VS Code](https://www.linkedin.com/feed/update/urn:li:share:7524923525288357889/)
 - [Inline pass/fail results on the test line](https://www.linkedin.com/feed/update/urn:li:share:7525314380956135424/)
 
-Release notes and the full history live in the [changelog](https://github.com/thepaneb/vscode-utplsql/blob/main/CHANGELOG.md).
+utPLSQL release notes and the full history live in the [changelog](https://github.com/thepaneb/vscode-utplsql/blob/main/CHANGELOG.md).
 
 ## Toolbox
 
@@ -119,7 +120,8 @@ Release notes and the full history live in the [changelog](https://github.com/th
 
 <p align="center">
   <sub>
-    Open to conversations about Oracle developer tooling, PL/SQL testing and developer experience.
+    Open to conversations about developer tooling, PL/SQL testing and
+    Python/Rust libraries.
     The fastest way to reach me is <a href="https://www.linkedin.com/in/gilcleber/">LinkedIn</a>.
   </sub>
 </p>
