@@ -58,9 +58,12 @@ or Instant Client in thin mode.
 ### [isis-report-lib](https://thepaneb.github.io/isis-report-lib/) — tabular reports from Python and Rust
 
 <p>
-  <a href="https://pypi.org/project/isis-report-lib/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/isis-report-lib.svg"></a>
-  <a href="https://github.com/thepaneb/isis-report-lib/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/thepaneb/isis-report-lib/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://codecov.io/gh/thepaneb/isis-report-lib"><img alt="Coverage" src="https://codecov.io/gh/thepaneb/isis-report-lib/graph/badge.svg"></a>
+  <a href="https://pypi.org/project/isis-report-lib/"><img alt="PyPI version (Python)" src="https://img.shields.io/pypi/v/isis-report-lib.svg"></a>
+  <a href="https://thepaneb.github.io/rust-isis-report-lib/"><img alt="crates.io version (Rust)" src="https://img.shields.io/crates/v/isis-report-lib.svg"></a>
+  <a href="https://docs.rs/isis-report-lib"><img alt="docs.rs (Rust)" src="https://docs.rs/isis-report-lib/badge.svg"></a>
+  <a href="https://github.com/thepaneb/isis-report-lib/actions/workflows/ci.yml"><img alt="CI (Python)" src="https://github.com/thepaneb/isis-report-lib/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/thepaneb/rust-isis-report-lib/actions/workflows/ci.yml"><img alt="CI (Rust)" src="https://github.com/thepaneb/rust-isis-report-lib/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://codecov.io/gh/thepaneb/isis-report-lib"><img alt="Coverage (Python)" src="https://codecov.io/gh/thepaneb/isis-report-lib/graph/badge.svg"></a>
 </p>
 
 One payload, four outputs: **PDF**, **HTML**, **XLSX** and **CSV** — declarative
@@ -71,7 +74,8 @@ hierarchical layouts, shipped as a library, a CLI and a composite GitHub Action.
 - **Built to ship** — ASVS-mapped security, pip-audit/Semgrep/CodeQL gates, SBOM and Sigstore attestations on every release
 - **Python and Rust** — the same payload contract in both; the Rust port is validated with golden parity fixtures
 
-`pip install isis-report-lib` · `cargo install isis-report-lib --features cli` · `Python 3.11+` · `Rust 1.89+` · `MIT`
+`pip install isis-report-lib` · `cargo install isis-report-lib --features cli`
+`Python 3.11+` · `Rust 1.89+` · `MIT`
 
 [Docs (en · pt-BR)](https://thepaneb.github.io/isis-report-lib/) ·
 [Gallery](https://thepaneb.github.io/isis-report-lib/gallery/) ·
