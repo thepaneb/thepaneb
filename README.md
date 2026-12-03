@@ -37,7 +37,7 @@ or Instant Client in thin mode.
 - **Coverage that points to your source** — Cobertura mapped back to `.pks` / `.pkb`, with inline decorations
 - **PL/SQL debugger** — breakpoints, stepping, variables and call stack through `DBMS_DEBUG`
 - **Oracle-direct execution** — `ut_runner.run` via node-oracledb, with real-time output
-- **24 UI languages** — the interface follows your VS Code language
+- **26 UI languages** — the interface follows your VS Code language
 
 `TypeScript` · `node-oracledb` · `Oracle 12.1+` · `MIT` · independent community project
 
@@ -54,7 +54,7 @@ or Instant Client in thin mode.
 [Website](https://thepaneb.github.io/vscode-utplsql/) ·
 [Releases](https://github.com/thepaneb/vscode-utplsql/releases)
 
-### [isis-report-lib](https://thepaneb.github.io/isis-report-lib/) — tabular reports from Python
+### [isis-report-lib](https://thepaneb.github.io/isis-report-lib/) — tabular reports from Python and Rust
 
 <p>
   <a href="https://pypi.org/project/isis-report-lib/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/isis-report-lib.svg"></a>
@@ -68,13 +68,14 @@ hierarchical layouts, shipped as a library, a CLI and a composite GitHub Action.
 - **Composed reports** — tables, KPIs, charts, crosstabs, TOC, images and watermarks
 - **Tamper-evident signing** — HMAC or Ed25519 seals with key rotation (`isis-report sign` / `verify`)
 - **Built to ship** — ASVS-mapped security, pip-audit/Semgrep/CodeQL gates, SBOM and Sigstore attestations on every release
-- **Python and Rust** — the same payload contract in both; the Rust port is validated with golden parity fixtures ([docs.rs](https://docs.rs/isis-report-lib))
+- **Python and Rust** — the same payload contract in both; the Rust port is validated with golden parity fixtures
 
 `pip install isis-report-lib` · `cargo install isis-report-lib --features cli` · `Python 3.11+` · `MIT`
 
-[Docs](https://thepaneb.github.io/isis-report-lib/) ·
+[Docs (en · pt-BR)](https://thepaneb.github.io/isis-report-lib/) ·
 [Gallery](https://thepaneb.github.io/isis-report-lib/gallery/) ·
 [API](https://thepaneb.github.io/isis-report-lib/api/) ·
+[Rust port](https://thepaneb.github.io/rust-isis-report-lib/) ·
 [Contributing](https://github.com/thepaneb/isis-report-lib/blob/main/CONTRIBUTING.md)
 
 ## Selected work
