@@ -128,3 +128,7 @@ utPLSQL release notes and the full history live in the [changelog](https://githu
     The fastest way to reach me is <a href="https://www.linkedin.com/in/gilcleber/">LinkedIn</a>.
   </sub>
 </p>
+
+<p align="center">
+  <sub><a href="https://buymeacoffee.com/gilclebera">☕ Buy me a coffee</a></sub>
+</p>
