@@ -51,8 +51,7 @@ or Instant Client in thin mode.
 <p align="center"><sub>Native Test Explorer — click the image for the demo</sub></p>
 
 [Marketplace](https://marketplace.visualstudio.com/items?itemName=paneb.vscode-utplsql) ·
-[Documentation](https://github.com/thepaneb/vscode-utplsql/wiki) ·
-[Website](https://thepaneb.github.io/vscode-utplsql/) ·
+[Website & docs](https://thepaneb.github.io/vscode-utplsql/) ·
 [Releases](https://github.com/thepaneb/vscode-utplsql/releases)
 
 ### [isis-report-lib](https://thepaneb.github.io/isis-report-lib/) — tabular reports from Python and Rust
